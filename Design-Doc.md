@@ -19,8 +19,11 @@ This project will use SQLite as the relational database option, and MongoDB as t
 
 ## SQLite
 Use DB Browser to create database, execute SQL queries, and have a visual platform to view the database on
+
 Data sent from LabVIEW will be saved in to tables
-3 tables - Devices, Raw Measurements, Summary Measurements <br />
+
+3 tables - Devices, Raw Measurements, Summary Measurements
+
 **Devices Table:** <br />
 4 columns - DeviceID, Name, Type, Location <br />
 **Raw Measurements Table:** <br />
@@ -32,7 +35,9 @@ Use the SQLite Library package in LabVIEW to connect to and communicate with a S
 
 ## MongoDB
 Use MongoDB Compass to create database, collections, and view contents
+
 Data sent from LabVIEW will be saved as a JSON file to a collection
+
 3 collections - Devices, Raw Measurements, Summary Measurements
 * Use Python to save to MongoDB as there is no driver to connect directly to LabVIEW
 * Use Python nodes to call a Python script from LabVIEW
