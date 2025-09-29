@@ -8,12 +8,13 @@ This project will acquire data over serial connection from an Arduino. The data 
 * The ability to save data to a non-relational database
 
 # Front Panel Design
-Insert wireframe here?
-Dialog box containing Thermocouple information
-SQLite Checkbox
-MongoDB Checkbox
-Start Button
-Stop Button
+Insert wireframe here? <br />
+COM port selector <br />
+Dialog box containing Thermocouple information <br />
+SQLite Checkbox <br />
+MongoDB Checkbox <br />
+Start Button <br />
+Stop Button <br />
 
 # Code Structure
 * Producer/consumer design pattern with 3 while loops - One to register and communicate user events from the front panel, one to read data, one to save data to a database
