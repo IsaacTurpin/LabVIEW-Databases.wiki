@@ -18,6 +18,8 @@ Insert wireframe here?
 This project will use SQLite as the relational database option, and MongoDB as the non-relational database option.
 
 ## SQLite
+Use DB Browser to create database, execute SQL queries, and have a visual platform to view the database on
+Data sent from LabVIEW will be saved in to tables
 3 tables - Devices, Raw Measurements, Summary Measurements <br />
 **Devices Table:** <br />
 4 columns - DeviceID, Name, Type, Location <br />
@@ -29,7 +31,19 @@ This project will use SQLite as the relational database option, and MongoDB as t
 Use the SQLite Library package in LabVIEW to connect to and communicate with a SQLite database.
 
 ## MongoDB
+Use MongoDB Compass to create database, collections, and view contents
+Data sent from LabVIEW will be saved as a JSON file to a collection
 3 collections - Devices, Raw Measurements, Summary Measurements
-Use a JSON string to save JSON files to a collection in the database. To connect to MongoDB... Python 
+* Use Python to save to MongoDB as there is no driver to connect directly to LabVIEW
+* Use Python nodes to call a Python script from LabVIEW
+* Limited to Python 3.9 for LabVIEW compatibility
+* Use pymongo library to connect to MongoDB as other methods require Python 3.10 or higher
+* Limited to MongoDB 4.4.29 for pymongo compatibility 
 
 # Tests
+## Unit Tests
+* Serial read test - Confirm LabVIEW is reading Arduino string successfully 
+* SQLite insert test - insert a fake measurement and verify the row exists by using DB Browser
+* MongoDB insert test - insert a fake measurement and verify JSON file exists in MongoDB Compass
+* Summary data test - assert that the mean values are correct
+
