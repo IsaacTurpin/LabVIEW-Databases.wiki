@@ -7,10 +7,26 @@ This project will acquire data over serial connection from an Arduino. The data 
 * The ability to save data to a relational database
 * The ability to save data to a non-relational database
 
-# Structure
+# Front Panel Design
+Insert wireframe here?
+
+# Code Structure
+* Producer/consumer design pattern with 3 while loops - One to register and communicate user events from the front panel, one to read data, one to save data to a database
+* Utilise channel wires to implement producer/consumer design pattern, transferring data between loops
 
 # Database Design
+This project will use SQLite as the relational database option, and MongoDB as the non-relational database option.
 
 ## SQLite
+3 tables - Devices, Raw Measurements, Summary Measurements
+Devices Table:
+4 columns - DeviceID, Name, Type, Location
+Raw Measurements Table:
+5 columns - MeasurementID, DeviceID, Timestamp, Value, Unit
+Summary Measurements Table:
+8 columns - SummaryID, DeviceID, StartTime, EndTime, MeanValue, MinValue, MaxValue, Unit
+Use the SQLite Library package in LabVIEW to connect to and communicate with a SQLite database.
 
 ## MongoDB
+3 collections - Devices, Raw Measurements, Summary Measurements
+Use a JSON string to save JSON files to a collection in the database. To connect to MongoDB... Python 
