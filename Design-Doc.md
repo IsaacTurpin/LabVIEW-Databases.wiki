@@ -9,6 +9,11 @@ This project will acquire data over serial connection from an Arduino. The data 
 
 # Front Panel Design
 Insert wireframe here?
+Dialog box containing Thermocouple information
+SQLite Checkbox
+MongoDB Checkbox
+Start Button
+Stop Button
 
 # Code Structure
 * Producer/consumer design pattern with 3 while loops - One to register and communicate user events from the front panel, one to read data, one to save data to a database
