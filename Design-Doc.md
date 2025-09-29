@@ -18,13 +18,14 @@ Insert wireframe here?
 This project will use SQLite as the relational database option, and MongoDB as the non-relational database option.
 
 ## SQLite
-3 tables - Devices, Raw Measurements, Summary Measurements
-Devices Table:
-4 columns - DeviceID, Name, Type, Location
-Raw Measurements Table:
-5 columns - MeasurementID, DeviceID, Timestamp, Value, Unit
-Summary Measurements Table:
-8 columns - SummaryID, DeviceID, StartTime, EndTime, MeanValue, MinValue, MaxValue, Unit
+3 tables - Devices, Raw Measurements, Summary Measurements <br />
+**Devices Table:** <br />
+4 columns - DeviceID, Name, Type, Location <br />
+**Raw Measurements Table:** <br />
+5 columns - MeasurementID, DeviceID, Timestamp, Value, Unit <br />
+**Summary Measurements Table:** <br />
+8 columns - SummaryID, DeviceID, StartTime, EndTime, MeanValue, MinValue, MaxValue, Unit <br />
+
 Use the SQLite Library package in LabVIEW to connect to and communicate with a SQLite database.
 
 ## MongoDB
