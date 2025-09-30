@@ -45,7 +45,7 @@ Data sent from LabVIEW will be saved in to tables
 Use the SQLite Library package in LabVIEW to connect to and communicate with a SQLite database.
 
 ## MongoDB
-Use MongoDB Compass to create database, collections, and view contents
+Use MongoDB Compass to create local database, collections, and view contents
 
 Data sent from LabVIEW will be saved as a JSON file to a collection
 
