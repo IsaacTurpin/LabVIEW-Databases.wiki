@@ -14,6 +14,7 @@ COM port selector <br />
 Dialog box containing Thermocouple information <br />
 SQLite Checkbox <br />
 MongoDB Checkbox <br />
+Confirm details button <br />
 Start Button <br />
 Stop Button <br />
 
