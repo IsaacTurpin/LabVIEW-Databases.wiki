@@ -18,6 +18,8 @@ Confirm details button <br />
 Start Button <br />
 Stop Button <br />
 
+Implement with a sequential design, each step should be disabled and greyed out until the step above is completed to ensure no manual errors are caused
+
 # Code Structure
 * Producer/consumer design pattern with 3 while loops - One to register and communicate user events from the front panel, one to read data, one to save data to a database
 * Utilise channel wires to implement producer/consumer design pattern, transferring data between loops
