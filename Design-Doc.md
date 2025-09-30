@@ -1,5 +1,5 @@
 # Overview
-This project will acquire data over serial connection from an Arduino. The data acquired will be values read from various Thermocouples. The name, device ID, and location of each Thermocouple will be inputted as controls on the front panel. The LabVIEW program will read this data and save it to a database of the user's choosing, along with the data from the controls to group data to a specific Thermocouple. As well as this, the LabVIEW program will save the average value of a run to a database upon completion. This will allow users to have easy, organised access to the raw measurements, mean measurements, device, and location of the device for each run of the program.
+This project will acquire data over serial connection from an Arduino. The data acquired will be values read from various sensors like thermocouples. The name, device ID, and location of each sensor will be inputted as controls on the front panel. The LabVIEW program will read this data and save it to a database of the user's choosing, along with the data from the controls to group data to a specific sensor. As well as this, the LabVIEW program will save the average value of a run to a database upon completion. This will allow users to have easy, organised access to the raw measurements, mean measurements, device, and location of the device for each run of the program.
 
 # Requirements
 * Acquire data over serial connection
@@ -31,9 +31,9 @@ Data sent from LabVIEW will be saved in to tables
 3 tables - Devices, Raw Measurements, Summary Measurements
 
 **Devices Table:** <br />
-4 columns - DeviceID, Name, Type, Location <br />
+4 columns - DeviceID, Name, Type (e.g. thermocouple or other type of sensor), Location <br />
 **Raw Measurements Table:** <br />
-5 columns - MeasurementID, DeviceID, Timestamp, Value, Unit <br />
+5 columns - MeasurementID, DeviceID, Timestamp, Value, Unit (e.g. degrees Celsius) <br />
 **Summary Measurements Table:** <br />
 8 columns - SummaryID, DeviceID, StartTime, EndTime, MeanValue, MinValue, MaxValue, Unit <br />
 
