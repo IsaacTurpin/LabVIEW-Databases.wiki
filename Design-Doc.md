@@ -10,7 +10,6 @@ This project will acquire data over serial connection from an Arduino. The data 
 # Front Panel Design
 <img width="850" height="626" alt="image" src="https://github.com/user-attachments/assets/56f0fbce-dba2-4886-b753-ec609121dc97" />
 
-Insert wireframe here? <br />
 COM port selector <br />
 Dialog box containing Thermocouple information <br />
 SQLite Checkbox <br />
