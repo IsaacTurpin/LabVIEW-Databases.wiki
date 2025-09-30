@@ -8,7 +8,8 @@ This project will acquire data over serial connection from an Arduino. The data 
 * The ability to save data to a non-relational database
 
 # Front Panel Design
-![alt](<img width="850" height="626" alt="image" src="https://github.com/user-attachments/assets/35251c34-ca26-4a68-92d1-e70930a926eb" />)
+<img width="850" height="626" alt="image" src="https://github.com/user-attachments/assets/56f0fbce-dba2-4886-b753-ec609121dc97" />
+
 Insert wireframe here? <br />
 COM port selector <br />
 Dialog box containing Thermocouple information <br />
