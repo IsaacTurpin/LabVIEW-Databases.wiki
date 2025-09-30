@@ -23,6 +23,7 @@ Implement with a sequential design, each step should be disabled and greyed out 
 # Code Structure
 * Producer/consumer design pattern with 3 while loops - One to register and communicate user events from the front panel, one to read data, one to save data to a database
 * Utilise channel wires to implement producer/consumer design pattern, transferring data between loops
+* Event-driven - code will be controlled from user events (button presses), handled in the user events while loop
 
 # Database Design
 This project will use SQLite as the relational database option, and MongoDB as the non-relational database option.
